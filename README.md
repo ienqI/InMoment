@@ -2,9 +2,9 @@
 
 **先把想法留下，再写成笔记、带进聊天，或和资料一起归档。**
 
-[English](README.en.md) · [使用指南](docs/USER_GUIDE.md) · [1.0.0 更新说明](docs/releases/1.0.0.md) · [完整更新记录](CHANGELOG.md) · [产品设计](docs/product/PRODUCT_STORY.md)
+[English](README.en.md) · [使用指南](docs/USER_GUIDE.md) · [1.1.0 更新说明](docs/releases/1.1.0.md) · [完整更新记录](CHANGELOG.md) · [产品设计](docs/product/PRODUCT_STORY.md)
 
-[![前往 InMoment 1.0.0 下载页](https://img.shields.io/badge/Windows_11_x64-%E4%B8%8B%E8%BD%BD_1.0.0-256D49?style=for-the-badge)](https://ienqi.github.io/InMoment/)
+[![前往 InMoment 1.1.0 下载页](https://img.shields.io/badge/Windows_11_x64-%E4%B8%8B%E8%BD%BD_1.1.0-256D49?style=for-the-badge)](https://ienqi.github.io/InMoment/)
 
 InMoment 是一个本地优先的 Windows 桌面工具，把当下的录音、截图和来源整理到可编辑的笔记中。你可以随手写一条，也可以在阅读或工作时说下来，再搜索、分组或导出。想继续讨论时，将笔记、图片和文件带进聊天，最后把有用的回答存回笔记。
 
@@ -31,7 +31,7 @@ InMoment 是一个本地优先的 Windows 桌面工具，把当下的录音、�
 
 ## 下载与开始使用
 
-当前稳定版为 **1.0.0**，适用于 **Windows 11 x64**。在官方下载页点击「下载 Windows 版」。版本和 SHA-256 校验文件也在同一页面。 [InMoment 下载页](https://ienqi.github.io/InMoment/)
+当前稳定版为 **1.1.0**，适用于 **Windows 11 x64**。在官方下载页点击「下载 Windows 版」。版本和 SHA-256 校验文件也在同一页面。 [InMoment 下载页](https://ienqi.github.io/InMoment/)
 
 1. 双击安装包，在向导里选择程序的安装目录。
 2. 安装完成后，从开始菜单打开 InMoment。升级或重装前先从系统托盘退出 InMoment，已有设置、笔记和附件留在当前 Windows 账户的资料目录。
@@ -47,7 +47,7 @@ InMoment 是一个本地优先的 Windows 桌面工具，把当下的录音、�
 | 在聊天中分析 PDF、文本、视频和图片 | 需所选服务支持；Gemini 可接收原始 PDF、MP4，GPT 可接收原始 PDF，DeepSeek 在本机提取 PDF 文字和抽样页图 |
 | 通过 GPT 或 DeepSeek 分析 MP4 | 本机先抽帧及转写；需额外提供 `ffmpeg.exe` 和 `ffprobe.exe`，放在程序旁的 `chat-media/bin/` 或加入 PATH。Gemini 原视频路径无需此工具 |
 
-1.0.0 的下载、升级和启动验证见[发布状态](docs/releases/READINESS.md)。
+各版本的验证范围见[发布状态](docs/releases/READINESS.md)。
 
 ## 资料、升级与版本
 

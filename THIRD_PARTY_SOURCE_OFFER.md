@@ -1,6 +1,6 @@
 # Third-party source locations and library replacement
 
-This file identifies source and replacement information for libraries bundled with InMoment 1.0.0. The matching source archives retain their original 0.14.31 filenames because the bundled dependency versions are unchanged. The original license texts govern. [Download page](https://ienqi.github.io/InMoment/#release) · [Companion archive list](OPEN_SOURCE_DOWNLOADS.md)
+This file identifies source and replacement information for libraries bundled with InMoment 1.1.0. The matching source archives retain their original 0.14.31 filenames because the bundled dependency versions are unchanged. The original license texts govern. [Download page](https://ienqi.github.io/InMoment/#release) · [Companion archive list](OPEN_SOURCE_DOWNLOADS.md)
 
 ## What the application includes
 

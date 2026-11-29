@@ -1,12 +1,16 @@
 # 版本下载说明
 
-当前稳定版本为 **1.0.0**，于 2026 年 11 月 26 日发布。安装包和 SHA-256 校验文件从 [InMoment 下载页](https://ienqi.github.io/InMoment/) 获取。下文保留早期版本的功能和文件名记录。
+当前稳定版本为 **1.1.0**，于 2026 年 11 月 30 日发布。安装包和 SHA-256 校验文件从 [InMoment 下载页](https://ienqi.github.io/InMoment/) 获取。下文保留早期版本的功能和文件名记录。
 
 ## 推荐版本
 
-**1.0.0 · `InMoment-Setup-1.0.0-x64.exe`**，适用于 Windows 11 x64。安装向导支持选择目录和创建桌面快捷方式。包内包含本地 SenseVoiceSmall 转写组件、语义模型、图像 OCR 及生产依赖。[本版更新说明](1.0.0.md) · [使用指南](../USER_GUIDE.md) · [发布状态](READINESS.md)
+**1.1.0 · `InMoment-Setup-1.1.0-x64.exe`**，适用于 Windows 11 x64。安装向导支持选择目录和创建桌面快捷方式。包内包含本地 SenseVoiceSmall 转写组件、语义模型、图像 OCR 及生产依赖。[本版更新说明](1.1.0.md) · [使用指南](../USER_GUIDE.md) · [发布状态](READINESS.md)
 
 本地基础功能无需 API Key；可选云端 AI 使用下载者自己的 DeepSeek、OpenAI（GPT）或 Gemini Key，并按服务商实际用量计费。具体服务、授权与截图发送范围见 [AI 服务设置](../AI_PROVIDER_SETUP.md)。
+
+## 1.0 历史版本
+
+[1.0.0](1.0.0.md) 是首个稳定版，安装包 `InMoment-Setup-1.0.0-x64.exe` 及校验文件仍可从 GitHub 获取。[GitHub Release](https://github.com/ienqI/InMoment/releases/tag/v1.0.0)
 
 ## 0.11—0.14 历史版本
 

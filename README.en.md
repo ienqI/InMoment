@@ -2,9 +2,9 @@
 
 **Capture a thought in context. Turn it into a note, discuss it with AI, or share it with its sources.**
 
-[简体中文](README.md) · [User guide, Chinese](docs/USER_GUIDE.md) · [1.0.0 release notes, Chinese](docs/releases/1.0.0.md) · [Changelog](CHANGELOG.md) · [Product decisions](docs/product/PRODUCT_STORY.md)
+[简体中文](README.md) · [User guide, Chinese](docs/USER_GUIDE.md) · [1.1.0 release notes, Chinese](docs/releases/1.1.0.md) · [Changelog](CHANGELOG.md) · [Product decisions](docs/product/PRODUCT_STORY.md)
 
-[![Go to the InMoment 1.0.0 download page](https://img.shields.io/badge/Windows_11_x64-Download_1.0.0-256D49?style=for-the-badge)](https://ienqi.github.io/InMoment/)
+[![Go to the InMoment 1.1.0 download page](https://img.shields.io/badge/Windows_11_x64-Download_1.1.0-256D49?style=for-the-badge)](https://ienqi.github.io/InMoment/)
 
 InMoment is a local-first Windows desktop app that brings recordings, screenshots, and source context into editable notes. Write a note directly or speak a thought while reading or working. Search, group, and export your notes, or bring notes and files into a chat and save useful exchanges back to the library.
 
@@ -31,7 +31,7 @@ Choose DeepSeek, OpenAI (GPT), or Google Gemini for cloud AI. Select a chat mode
 
 ## Download and run
 
-The current stable version is **1.0.0** for **Windows 11 x64**. Choose the Windows download button on the official page. The version and SHA-256 checksum are listed on the same page. [InMoment download page](https://ienqi.github.io/InMoment/)
+The current stable version is **1.1.0** for **Windows 11 x64**. Choose the Windows download button on the official page. The version and SHA-256 checksum are listed on the same page. [InMoment download page](https://ienqi.github.io/InMoment/)
 
 1. Open the installer and choose an installation folder in the wizard.
 2. Open InMoment from the Start menu after setup. Before an upgrade or reinstall, exit InMoment from the system tray. Your Windows profile retains the existing settings, notes, and attachments.
@@ -47,7 +47,7 @@ The current stable version is **1.0.0** for **Windows 11 x64**. Choose the Windo
 | PDF, text, video and image attachments in chat | Provider support is required. Gemini can receive original PDFs and MP4s, and GPT can receive original PDFs. DeepSeek receives locally extracted PDF text and sampled page images |
 | MP4 analysis with GPT or DeepSeek | Local frame sampling and transcription require external `ffmpeg.exe` and `ffprobe.exe`. Put them in `chat-media/bin/` next to the app, or on PATH. Gemini's original-video route does not need them |
 
-See [release verification](docs/releases/READINESS.md) for the 1.0.0 download, upgrade, and launch results.
+See the [release verification record](docs/releases/READINESS.md) for the checks performed for each version.
 
 ## Your data, upgrades and versions
 
